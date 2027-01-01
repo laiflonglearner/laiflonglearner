@@ -1,25 +1,25 @@
 <!-- productive-box:start -->
 <div align="center">
 
-### 🐿️ cozily crafting beneath the old oak
+### 🐿️ patching bugs in the early morning light
 
 </div>
 
 ```text
 𖧷──〢𝗹𝗮𝗻𝗴𝘂𝗮𝗴𝗲 𝘀𝘁𝗮𝗰𝗸                                       𖧷──〢𝗽𝗲𝗮𝗸 𝗵𝗼𝘂𝗿𝘀 𝘁𝗵𝗶𝘀 𝘆𝗲𝗮𝗿
-TypeScript       ✦✦✦✦✦✦✦✦✦✦✦✦✧✧✧✧✧  67.2%        2159 commits  27.4% ✦✦✦✦✧✧✧✧✧✧✧✧✧✧✧✧ ⁦🥝 4am-1pm الصباح⁩
-Jupyter Notebook ✦✦✦✧✧✧✧✧✧✧✧✧✧✧✧✧✧  19.4%        1854 commits  23.5% ✦✦✦✦✧✧✧✧✧✧✧✧✧✧✧✧ ⁦🥭 1pm-5pm النهار⁩
-PLpgSQL          ✦✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧   7.9%        2221 commits  28.1% ✦✦✦✦✦✧✧✧✧✧✧✧✧✧✧✧ ⁦🍓 5pm-9pm المساء⁩
-JavaScript       ✦✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧   3.8%        1659 commits  21.0% ✦✦✦✧✧✧✧✧✧✧✧✧✧✧✧✧ ⁦🫐 9pm-4am الليل⁩
+TypeScript       ✦✦✦✦✦✦✦✦✦✦✦✦✧✧✧✧✧  67.9%        2170 commits  27.3% ✦✦✦✦✧✧✧✧✧✧✧✧✧✧✧✧ ⁦🥝 4am-1pm الصباح⁩
+Jupyter Notebook ✦✦✦✧✧✧✧✧✧✧✧✧✧✧✧✧✧  18.4%        1857 commits  23.4% ✦✦✦✦✧✧✧✧✧✧✧✧✧✧✧✧ ⁦🥭 1pm-5pm النهار⁩
+PLpgSQL          ✦✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧   7.5%        2232 commits  28.1% ✦✦✦✦✦✧✧✧✧✧✧✧✧✧✧✧ ⁦🍓 5pm-9pm المساء⁩
+JavaScript       ✦✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧   3.7%        1680 commits  21.2% ✦✦✦✧✧✧✧✧✧✧✧✧✧✧✧✧ ⁦🫐 9pm-4am الليل⁩
 ```
 
 ```text
 𖧷──〢𝘀𝘁𝘂𝗳𝗳 𝗶’𝘃𝗲 𝗯𝗲𝗲𝗻 𝗯𝘂𝗶𝗹𝗱𝗶𝗻𝗴                                              𖧷──〢𝗵𝗼𝘄 𝗶𝘁’𝘀 𝗯𝗲𝗲𝗻 𝗴𝗼𝗶𝗻𝗴
-🌿 lifelong-habit      ✦✦✦✦✦✦✦✦✦✦✦✦✦✧✧  88.3% 6967 commits        Aug ‘26 ✦✦✧✧✧✧✧✧✧✧✧✧✧✧✧  277 commits
-🪶 laiflonglearner.com ✦✧✧✧✧✧✧✧✧✧✧✧✧✧✧   3.7%  294 commits        Sep ‘26 ✦✦✦✦✦✦✦✦✦✧✧✧✧✧✧ 1225 commits
-🧮 productive-box      ✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧   1.2%   95 commits        Oct ‘26 ✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦ 1964 commits
-🌙 sleeby              ✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧   0.5%   38 commits        Nov ‘26 ✦✦✦✦✦✦✦✦✦✧✧✧✧✧✧ 1157 commits
-🧶 other               ✦✧✧✧✧✧✧✧✧✧✧✧✧✧✧   6.3%  499 commits        Dec ‘26 ✦✦✦✦✧✧✧✧✧✧✧✧✧✧✧  547 commits
+🌿 lifelong-habit      ✦✦✦✦✦✦✦✦✦✦✦✦✦✧✧  88.3% 7012 commits        Sep ‘26 ✦✦✦✦✦✦✦✦✦✧✧✧✧✧✧ 1225 commits
+🪶 laiflonglearner.com ✦✧✧✧✧✧✧✧✧✧✧✧✧✧✧   3.7%  294 commits        Oct ‘26 ✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦ 1964 commits
+🧮 productive-box      ✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧   1.2%   95 commits        Nov ‘26 ✦✦✦✦✦✦✦✦✦✧✧✧✧✧✧ 1157 commits
+🌙 sleeby              ✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧   0.5%   38 commits        Dec ‘26 ✦✦✦✦✦✧✧✧✧✧✧✧✧✧✧  590 commits
+🧶 other               ✦✧✧✧✧✧✧✧✧✧✧✧✧✧✧   6.3%  500 commits        Jan ‘27 ✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧    3 commits
 ```
 <!-- productive-box:end -->
 
